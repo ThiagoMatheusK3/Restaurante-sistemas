@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <title>Consultar Pedido</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/consultar.css">
+</head>
+<body>
+  <section class="panel">
+    <div class="top">
+      <h1>🔍 Consultar</h1>
+      <span class="badge" id="badge">OK</span>
+    </div>
+
+    <p class="muted">Digite o ID do pedido para consultar.</p>
+
+    <div class="box">
+      <label>Pedido ID</label>
+      <div class="row">
+        <input id="pedidoId" type="number" min="1" placeholder="Ex: 1">
+        <button class="primary" id="btnConsultar">Consultar</button>
+      </div>
+
+      <div class="statusline" id="statusline"></div>
+    </div>
+
+    <div class="result" id="resultado" style="display:none;"></div>
+
+    <div class="footer">
+      <button id="btnHome">🏠 Home</button>
+    </div>
+  </section>
+
+  <script src="/consultar.js"></script>
+</body>
+</html>

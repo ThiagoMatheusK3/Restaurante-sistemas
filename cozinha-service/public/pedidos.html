@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <title>Cozinha - Pedidos</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="/pedidos.css" />
+</head>
+<body>
+  <section class="panel">
+    <div class="top">
+      <h1>Cozinha</h1>
+      <span class="badge" id="badge">OK</span>
+    </div>
+
+    <p class="muted">
+      Lista vem dos eventos do RabbitMQ. Você pode consultar por ID e executar ações.
+    </p>
+
+    <div class="controls">
+      <button id="btnReload">🔄 Atualizar</button>
+
+      <input id="pid" type="number" min="1" placeholder="ID (ex: 1)" />
+      <button id="btnBuscar">🔍 Consultar</button>
+
+      <button id="btnHome">🏠 Home</button>
+    </div>
+
+    <div class="statusline" id="statusline">Carregando...</div>
+
+    <div class="list" id="lista"></div>
+
+    <div class="details" id="detalhes" style="display:none;">
+      <div class="detailsHead">
+        <h2>Detalhes</h2>
+        <div class="detailBtns">
+          <button class="primary" id="btnIniciar">▶ Iniciar preparo</button>
+          <button class="primary" id="btnPronto">✅ Marcar pronto</button>
+        </div>
+      </div>
+      <div id="det"></div>
+    </div>
+  </section>
+
+  <script src="/pedidos.js"></script>
+</body>
+</html>

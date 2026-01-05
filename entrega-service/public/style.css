@@ -1,0 +1,128 @@
+:root {
+    --panel: #ffffff;
+    --text: #111827;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+  }
+  
+  * { box-sizing: border-box; }
+  
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #c1121f; /* fundo vermelho */
+    color: var(--text);
+    min-height: 100vh;
+    display: grid;
+    place-items: center; /* centraliza */
+  }
+  
+  .panel {
+    width: 700px;
+    height: 700px;
+    background: var(--panel);
+    border: 2px solid rgba(0,0,0,0.08);
+    border-radius: 18px;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.25);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  
+  .top h1 {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.1;
+  }
+  
+  .badge {
+    font-size: 12px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #111827;
+    color: #fff;
+    white-space: nowrap;
+  }
+  
+  .controls {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  
+  select, button {
+    height: 34px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #fff;
+    padding: 0 10px;
+    cursor: pointer;
+    font-size: 13px;
+  }
+  
+  button.primary {
+    border-color: #111827;
+  }
+  
+  .statusline {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: -4px;
+  }
+  
+  .list {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 10px;
+    overflow: auto;
+    flex: 1;
+    background: #fafafa;
+  }
+  
+  .item {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .item:last-child { margin-bottom: 0; }
+  
+  .item .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .item b { font-size: 14px; }
+  
+  .item small { color: var(--muted); }
+  
+  .item .btnrow {
+    margin-top: 10px;
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+  
+  .empty {
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+    padding: 40px 10px;
+  }
+  

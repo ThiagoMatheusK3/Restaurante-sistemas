@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <title>Entrega</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <section class="panel">
+    <div class="top">
+      <h1>Entrega</h1>
+      <span class="badge" id="badge">OK</span>
+    </div>
+
+    <div class="controls">
+      <select id="statusSelect">
+        <option value="PRONTO">PRONTO</option>
+        <option value="AGUARDANDO_RETIRADA">AGUARDANDO_RETIRADA</option>
+        <option value="EM_ENTREGA">EM_ENTREGA</option>
+        <option value="FINALIZADO">FINALIZADO</option>
+      </select>
+
+      <button id="btnReload">Recarregar</button>
+    </div>
+
+    <div class="statusline" id="statusline">Carregando...</div>
+
+    <div class="list" id="list"></div>
+  </section>
+
+  <script src="/app.js"></script>
+</body>
+</html>

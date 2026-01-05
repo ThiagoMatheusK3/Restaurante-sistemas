@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <title>Fazer Pedido</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/fazer.css">
+</head>
+<body>
+  <section class="panel">
+    <div class="top">
+      <h1>🛒 Fazer Pedido</h1>
+      <span class="badge" id="badge">OK</span>
+    </div>
+
+    <p class="muted">Preencha e envie seu pedido.</p>
+
+    <div class="form">
+      <label>Cliente ID</label>
+      <input id="clienteId" type="number" value="1" min="1">
+
+      <div class="grid">
+        <div>
+          <label>X-burguer</label>
+          <input id="qtdX" type="number" value="1" min="0">
+        </div>
+        <div>
+          <label>Refrigerante</label>
+          <input id="qtdRefri" type="number" value="1" min="0">
+        </div>
+      </div>
+
+      <div class="row">
+        <button class="primary" id="btnEnviar">Enviar pedido</button>
+        <button id="btnHome">🏠 Home</button>
+      </div>
+
+      <div class="statusline" id="statusline"></div>
+    </div>
+  </section>
+
+  <script src="/fazer.js"></script>
+</body>
+</html>

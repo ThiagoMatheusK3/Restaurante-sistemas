@@ -1,0 +1,14 @@
+[
+  {
+    "pedidoId": 2,
+    "status": "FINALIZADO",
+    "clienteId": 1,
+    "updatedAt": 1767608905903
+  },
+  {
+    "pedidoId": 1,
+    "status": "FINALIZADO",
+    "clienteId": 1,
+    "updatedAt": 1767608905200
+  }
+]
